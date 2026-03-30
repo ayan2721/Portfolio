@@ -14,7 +14,7 @@ const projectsData = [
     {
         id: 2,
         title: "BookMyShow - A Movie Ticket Booking Platform",
-        description: "Instant messaging app supporting private & group chats. Built with WebSockets for real-time communication and features message read receipts.",
+        description: "A full-stack movie ticket booking platform where users can browse movies, check show timings, and book tickets. Includes real-time seat selection and booking updates.",
         image: "https://getlogo.net/wp-content/uploads/2020/04/bookmyshow-logo-vector.png",
         tags: ["React", "Socket.io", "Express", "MongoDB"],
         githubUrl: "https://github.com/ayan2721/movieapp",
@@ -23,7 +23,7 @@ const projectsData = [
     {
         id: 3,
         title: "Dice Game",
-        description: "Web application that generates unique images from text descriptions using OpenAI's DALL-E API. Includes secure user prompt history.",
+        description: "A fun interactive dice game where players roll dice and compete based on random outcomes. Built with React and styled using Tailwind CSS for a responsive UI.",
         image: "https://img.freepik.com/premium-vector/d-white-dice_118813-4506.jpg",
         tags: ["React", "HTML", "Tailwind CSS"],
         githubUrl: "#",
